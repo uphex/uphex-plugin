@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "uphex": {
+      "type": "http",
+      "url": "https://app.uphex.com/api/mcp",
+      "placement": "server"
+    }
+  }
+}
