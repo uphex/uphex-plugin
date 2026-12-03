@@ -73,7 +73,7 @@ The hosted server is the source of truth for tool names and schemas. The live ca
 
 ## Support
 
-Questions or issues: [support@uphex.com](mailto:support@uphex.com)
+Questions or issues: [help@uphex.com](mailto:help@uphex.com)
 
 Logo is UpHex's official hexagon mark.
 
